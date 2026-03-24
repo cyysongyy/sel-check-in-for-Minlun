@@ -1,0 +1,194 @@
+
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEL Check-in 導航員 - 狀態先於內容</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap');
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+        }
+        .capsule-btn:active {
+            transform: scale(0.95);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen p-4 md:p-8">
+
+    <div class="max-w-5xl mx-auto">
+        <!-- Header -->
+        <header class="mb-10 text-center">
+            <h1 class="text-3xl md:text-4xl font-bold text-slate-900 mb-2">SEL Check-in 導航員</h1>
+            <p class="text-slate-500 flex items-center justify-center gap-2">
+                <i data-lucide="info" class="w-4 h-4"></i> 狀態先於內容 (State precedes learning)
+            </p>
+        </header>
+
+        <!-- Section 1: WHY? 3R Core -->
+        <section class="mb-12">
+            <div class="flex items-center gap-2 mb-6">
+                <div class="w-1 h-6 bg-indigo-600 rounded-full"></div>
+                <h2 class="text-xl font-bold">一、WHY? 3R 核心理念</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <!-- Reset -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                    <div class="bg-blue-500 text-white w-12 h-12 rounded-xl flex items-center justify-center mb-4">
+                        <i data-lucide="refresh-ccw" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Reset 重置</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed">從衝突或刺激中找回注意力，讓神經系統回歸平靜。</p>
+                </div>
+                <!-- Relate -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                    <div class="bg-rose-500 text-white w-12 h-12 rounded-xl flex items-center justify-center mb-4">
+                        <i data-lucide="heart" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Relate 連結</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed">建立心理安全感與支持網格，讓學生感到被看見與聽見。</p>
+                </div>
+                <!-- Ready -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                    <div class="bg-amber-500 text-white w-12 h-12 rounded-xl flex items-center justify-center mb-4">
+                        <i data-lucide="rocket" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Ready 準備</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed">調節能量頻率，讓前額葉皮質開機，進入可學習狀態。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: WHAT? 4 Domains -->
+        <section class="mb-12">
+            <div class="flex items-center gap-2 mb-6">
+                <div class="w-1 h-6 bg-indigo-600 rounded-full"></div>
+                <h2 class="text-xl font-bold">二、WHAT? 4 大範疇膠囊</h2>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <!-- Energy -->
+                <button class="capsule-btn bg-amber-50 border-2 border-amber-200 text-amber-600 p-4 rounded-3xl flex flex-col items-center justify-center gap-3 transition-all hover:brightness-95">
+                    <div class="p-2 bg-white rounded-full shadow-sm">
+                        <i data-lucide="zap" class="w-6 h-6"></i>
+                    </div>
+                    <span class="font-bold">能量校準</span>
+                    <span class="text-[10px] opacity-80 text-center px-2 hidden md:block">適用於眼神渙散、動力低落時。</span>
+                </button>
+                <!-- Mindful -->
+                <button class="capsule-btn bg-blue-50 border-2 border-blue-200 text-blue-600 p-4 rounded-3xl flex flex-col items-center justify-center gap-3 transition-all hover:brightness-95">
+                    <div class="p-2 bg-white rounded-full shadow-sm">
+                        <i data-lucide="waves" class="w-6 h-6"></i>
+                    </div>
+                    <span class="font-bold">靜心覺察</span>
+                    <span class="text-[10px] opacity-80 text-center px-2 hidden md:block">適用於情緒浮躁、焦慮時。</span>
+                </button>
+                <!-- Reflect -->
+                <button class="capsule-btn bg-purple-50 border-2 border-purple-200 text-purple-600 p-4 rounded-3xl flex flex-col items-center justify-center gap-3 transition-all hover:brightness-95">
+                    <div class="p-2 bg-white rounded-full shadow-sm">
+                        <i data-lucide="lightbulb" class="w-6 h-6"></i>
+                    </div>
+                    <span class="font-bold">融入反思</span>
+                    <span class="text-[10px] opacity-80 text-center px-2 hidden md:block">適用於課堂結束或遇到難題時。</span>
+                </button>
+                <!-- Relation -->
+                <button class="capsule-btn bg-rose-50 border-2 border-rose-200 text-rose-600 p-4 rounded-3xl flex flex-col items-center justify-center gap-3 transition-all hover:brightness-95">
+                    <div class="p-2 bg-white rounded-full shadow-sm">
+                        <i data-lucide="users" class="w-6 h-6"></i>
+                    </div>
+                    <span class="font-bold">關係文化</span>
+                    <span class="text-[10px] opacity-80 text-center px-2 hidden md:block">適用於冷漠或衝突後，建立感激。</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Section 3: HOW? Tactical Combos -->
+        <section class="mb-8">
+            <div class="flex items-center gap-2 mb-6">
+                <div class="w-1 h-6 bg-indigo-600 rounded-full"></div>
+                <h2 class="text-xl font-bold">三、HOW? 實務操作：時段戰術</h2>
+            </div>
+            <div class="bg-white rounded-3xl shadow-sm border border-slate-100 overflow-hidden">
+                <div class="p-4 bg-indigo-50 border-b border-indigo-100 text-indigo-700 text-sm font-medium flex items-center gap-2">
+                    <i data-lucide="clock" class="w-4 h-4"></i> 根據情境「點餐」：Combo 組合推薦
+                </div>
+                <div class="divide-y divide-slate-100">
+                    <!-- Item 1 -->
+                    <div class="p-5 flex flex-col md:flex-row md:items-center justify-between gap-4 hover:bg-slate-50 transition-colors">
+                        <div class="flex items-center gap-4">
+                            <span class="text-2xl">🔔</span>
+                            <div>
+                                <h4 class="font-bold text-slate-900">大下課後</h4>
+                                <p class="text-sm text-slate-500">生理重置 (Reset) → 心靈連結 (Relate)</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="px-3 py-1 bg-slate-100 rounded-full text-xs font-semibold text-slate-600">#靜心</span>
+                            <span class="px-3 py-1 bg-slate-100 rounded-full text-xs font-semibold text-slate-600">#關係</span>
+                            <i data-lucide="chevron-right" class="w-4 h-4 text-slate-300 ml-2 hidden md:block"></i>
+                        </div>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="p-5 flex flex-col md:flex-row md:items-center justify-between gap-4 hover:bg-slate-50 transition-colors">
+                        <div class="flex items-center gap-4">
+                            <span class="text-2xl">☀️</span>
+                            <div>
+                                <h4 class="font-bold text-slate-900">第一節課</h4>
+                                <p class="text-sm text-slate-500">大腦開機 (Ready) → 引發好奇心</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="px-3 py-1 bg-slate-100 rounded-full text-xs font-semibold text-slate-600">#能量</span>
+                            <span class="px-3 py-1 bg-slate-100 rounded-full text-xs font-semibold text-slate-600">#反思</span>
+                            <i data-lucide="chevron-right" class="w-4 h-4 text-slate-300 ml-2 hidden md:block"></i>
+                        </div>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="p-5 flex flex-col md:flex-row md:items-center justify-between gap-4 hover:bg-slate-50 transition-colors">
+                        <div class="flex items-center gap-4">
+                            <span class="text-2xl">🏃</span>
+                            <div>
+                                <h4 class="font-bold text-slate-900">體育課後</h4>
+                                <p class="text-sm text-slate-500">重置亢奮 (Reset) → 回歸學習頻率</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="px-3 py-1 bg-slate-100 rounded-full text-xs font-semibold text-slate-600">#靜心</span>
+                            <span class="px-3 py-1 bg-slate-100 rounded-full text-xs font-semibold text-slate-600">#能量</span>
+                            <i data-lucide="chevron-right" class="w-4 h-4 text-slate-300 ml-2 hidden md:block"></i>
+                        </div>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="p-5 flex flex-col md:flex-row md:items-center justify-between gap-4 hover:bg-slate-50 transition-colors">
+                        <div class="flex items-center gap-4">
+                            <span class="text-2xl">📦</span>
+                            <div>
+                                <h4 class="font-bold text-slate-900">最後一節</h4>
+                                <p class="text-sm text-slate-500">打包收穫 → 帶著正向情緒回家</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="px-3 py-1 bg-slate-100 rounded-full text-xs font-semibold text-slate-600">#反思</span>
+                            <span class="px-3 py-1 bg-slate-100 rounded-full text-xs font-semibold text-slate-600">#關係</span>
+                            <i data-lucide="chevron-right" class="w-4 h-4 text-slate-300 ml-2 hidden md:block"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center text-slate-400 text-xs py-8">
+            © SEL Check-in 導航系統 · 專為現代課堂設計
+        </footer>
+    </div>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
